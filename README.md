@@ -1,2 +1,2 @@
 # silvernwogu.github.io
-Health Data Analyst
+Genomics | Computational Biology | Bioinformatics
